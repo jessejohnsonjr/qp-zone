@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The QP Zone</title>
+  <meta name="description" content="The QP Zone — games, books, clothing, and music." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="brand">The QP Zone</h1>
+      <nav class="nav">
+        <a href="#games">Games</a>
+        <a href="#clothing">Clothing</a>
+        <a href="#books">Books</a>
+        <a href="#signup">Sign Up</a>
+        <button id="music-toggle" class="btn btn-outline" aria-label="Toggle background music">▶ Play Music</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero / Intro -->
+  <section class="hero">
+    <div class="container">
+      <h2>Welcome to The QP Zone</h2>
+      <p>Your spot for curated games, great reads, fresh fits, and original tunes.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#games">Browse Games</a>
+        <a class="btn btn-ghost" href="#signup">Get Updates</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Games -->
+  <section id="games" class="section">
+    <div class="container">
+      <h3 class="section-title">🎮 Game Recommendations</h3>
+      <p class="section-subtitle">Handpicked titles you’ll actually enjoy.</p>
+      <div id="games-grid" class="grid"></div>
+    </div>
+  </section>
+
+  <!-- Clothing -->
+  <section id="clothing" class="section">
+    <div class="container">
+      <h3 class="section-title">🧥 Clothing for Sale</h3>
+      <p class="section-subtitle">Limited drops and casual staples from The QP Zone.</p>
+      <div id="clothing-grid" class="grid"></div>
+      <div class="note">
+        <strong>Heads‑up:</strong> These demo “Buy” buttons are placeholders.
+        For real payments on a GitHub Pages site, connect a service like
+        <em>Shopify Buy Button</em>, <em>Stripe Checkout</em>, or a <em>PayPal</em> button.
+      </div>
+    </div>
+  </section>
+
+  <!-- Books -->
+  <section id="books" class="section">
+    <div class="container">
+      <h3 class="section-title">📚 Book Recommendations</h3>
+      <p class="section-subtitle">Stories and insights worth your time.</p>
+      <div id="books-grid" class="grid"></div>
+    </div>
+  </section>
+
+  <!-- Email Signup -->
+  <section id="signup" class="section">
+    <div class="container">
+      <h3 class="section-title">📧 Sign up for updates</h3>
+      <p class="section-subtitle">Get new drops, playlists, and picks in your inbox.</p>
+
+      <!-- Replace action URL with your Formspree endpoint: https://formspree.io/ -->
+      <form id="email-form" class="form" action="https://formspree.io/f/your-form-id" method="POST">
+        <label>
+          Name
+          <input type="text" name="name" placeholder="Your name" required />
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="you@example.com" required />
+        </label>
+        <button class="btn" type="submit">Sign Up</button>
+        <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
+      </form>
+      <p class="note">
+        Prefer a no-service approach? You can use a <code>mailto:</code> form, but it opens the user’s email client and isn’t reliable.
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> The QP Zone • Built with 💙 + 💜</p>
+    </div>
+  </footer>
+
+  <!-- Background Audio (user-initiated to satisfy autoplay policies) -->
+  <audio id="bg-audio" preload="auto" loop>
+    <source src="assets/audio/background.mp3" type="audio/mpeg">
+    <source src="assets/audio/background.ogg" type="audio/ogg">
+    <source src="assets/audio/background.wav" type="audio/wav">
+    Your browser does not support the audio element.
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
